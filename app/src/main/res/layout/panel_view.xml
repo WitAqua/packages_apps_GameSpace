@@ -85,8 +85,8 @@
                     android:layout_alignParentEnd="true" 
                     android:layout_toEndOf="@id/battery_view"
                     android:gravity="end|center_vertical"
-                    android:format12Hour="EEE, d MMM"
-                    android:format24Hour="EEE, d MMM"
+                    android:format12Hour="@string/date_format"
+                    android:format24Hour="@string/date_format"
                     android:textSize="13sp" />
             </RelativeLayout>
 

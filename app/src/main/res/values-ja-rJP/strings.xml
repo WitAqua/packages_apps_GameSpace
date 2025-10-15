@@ -84,4 +84,6 @@
     <!-- Danmaku Notification Mode -->
     <string name="danmaku_notification_mode_title">弾幕通知モード</string>
     <string name="danmaku_notification_mode_summary">ゲーム中に弾幕コメントとして通知を表示する</string>
+    <!-- Date format -->
+    <string name="date_format">MMMd日 E曜日</string>
 </resources>
